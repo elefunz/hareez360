@@ -1,6 +1,6 @@
 // Versi dan senarai fail diisi oleh vite.config.ts semasa binaan.
 const VERSION = "fc05b68cfd5e";
-const FILES = ["./","./assets/icons/apple-touch-icon.png","./assets/icons/favicon.ico","./assets/icons/icon-192.png","./assets/icons/icon-512.png","./assets/icons/icon-maskable-192.png","./assets/icons/icon-maskable-512.png","./assets/index-De4XXDoV.js","./assets/index-iXBahdeQ.css","./assets/instrument-sans-latin-ext-wght-normal-8NMZjYNS.woff2","./assets/instrument-sans-latin-wght-normal-C3if3YWj.woff2","./assets/lexend-extra-wght-normal-DrNgVLVx.woff2","./assets/lexend-latin-ext-wght-normal-DdlwwmGo.woff2","./assets/lexend-latin-wght-normal-B35vnwOg.woff2","./assets/lexend-vietnamese-wght-normal-ctFJcs6U.woff2","./assets/logo-hareez360-besar-BKUH6jbV.webp","./assets/logo-hareez360-kecil-CdjRkeHG.webp","./manifest.json"];
+const FILES = ["./","./apple-touch-icon.png","./favicon.ico","./icon-192.png","./icon-512.png","./icon-maskable-192.png","./icon-maskable-512.png","./index-De4XXDoV.js","./index-iXBahdeQ.css","./instrument-sans-latin-ext-wght-normal-8NMZjYNS.woff2","./instrument-sans-latin-wght-normal-C3if3YWj.woff2","./lexend-extra-wght-normal-DrNgVLVx.woff2","./lexend-latin-ext-wght-normal-DdlwwmGo.woff2","./lexend-latin-wght-normal-B35vnwOg.woff2","./lexend-vietnamese-wght-normal-ctFJcs6U.woff2","./logo-hareez360-besar-BKUH6jbV.webp","./logo-hareez360-kecil-CdjRkeHG.webp","./manifest.json"];
 const CACHE = `hareez360-${VERSION}`;
 
 self.addEventListener('install', (event) => {
